@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>produtos</title>|
+    <style>
+        body {
+            font-family: 'arial', sans-serif;
+            background-color: #f1f5f9;
+            margin: 0%;padding: 0%;
+        }
+        header {
+            background-color: #0b1220;
+            color: white;
+            padding: 30px 20px;
+            text-align: center;
+        }   
+        nav {background: #1e293b;}
+        nav ul {list-style: none; display: flex;
+                justify-content: center;gap: 4px;
+                margin: 0%;padding: 0%;}
+        nav a {display: block; color: #cbd5e1;
+                padding: 12px 22px;
+                text-decoration: none; font-weight: 500;}
+        nav a:hover {background-color: #334155; color: white;}
+        main {padding: 1000px; margin:0 auto; padding: 30px 20px ;}
+        main h2 {color: #0f172a;margin-bottom: 20px;}
+        .produtos-grid {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            border-radius: 12px;
+             padding: 16px;
+             width: 200px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.8);
+             }
+                   
+            .card-img {
+                background-color: #e2e8f0;
+                height: 130px;
+                border-radius: 8px;
+                margin-bottom: 12px;
+            }
+
+    </style>
+
+</head>
+<body>
+    <header>
+        <h1>nossa loja</h1>
+        <p>desenvolvida por : [PIETRO] </p>
+    </header>
+
+    <nav>
+        <ul> 
+            <li><a href="index.html">Início</a></li>
+            <li><a href="sobre.html">sobre</a></li>
+            <li><a href="produtos.html">Produtos</a></li>
+            <li><a href="contato.html">Contato</a></li>
+        </ul>
+
+    
+    </nav>
+
+    <main>
+        <h2>NOSSOS Produtos</h2>
+        <div class="produtos-grid">
+
+            <div class="card">
+                <div class="card-img"></div>
+                <h3>card de jogo </h3>
+                <p>card de jogo no ff.</p>
+                <span class="preco">R$ 49,99</span>  
+            </div>
+            <div class="card">
+                <div class="card-img"></div>
+                <h3>diamante </h3>
+                <p>diamante no jogo .</p>
+                <span class="preco">R$ 99,99</span>  
+            </div>
+            <div class="card">
+                <div class="card-img"></div>
+                <h3>celular </h3>
+                <p>celular iphone.</p>
+                <span class="preco">R$ 999,99</span>  
+            </div>
+        </div>   
+    </main>
+    
+</body>
+</html>

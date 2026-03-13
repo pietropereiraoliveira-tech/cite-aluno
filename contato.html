@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contato</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <nav><!-- copie o nav do index.html --></nav>
+
+  <main>
+    <h1>Fale Conosco</h1>
+
+    <form action="#" method="post" class="form-contato">
+
+      <!-- CAMPO 1: Nome -->
+      <div class="campo">
+        <label for="nome">Nome completo:</label>
+        <input type="text" name="nome" id="nome"
+               placeholder="Digite seu nome completo" required>
+      </div>
+
+      <!-- CAMPO 2: E-mail -->
+      <div class="campo">
+        <label for="email">E-mail:</label>
+        <input type="email" name="email" id="email"
+               placeholder="voce@email.com" required>
+      </div>
+
+      <!-- CAMPO 3: Assunto -->
+      <div class="campo">
+        <label for="assunto">Assunto:</label>
+        <select name="assunto" id="assunto" required>
+          <option value="">-- Selecione o assunto --</option>
+          <option value="duvida">Dúvida</option>
+          <option value="orcamento">Orçamento</option>
+          <option value="sugestao">Sugestão</option>
+          <option value="reclamacao">Reclamação</option>
+          <option value="outro">Outro</option>
+        </select>
+      </div>
+
+      <!-- CAMPO 4: Mensagem -->
+      <div class="campo">
+        <label for="mensagem">Mensagem:</label>
+        <textarea name="mensagem" id="mensagem"
+                  rows="6" placeholder="Escreva sua mensagem aqui..."
+                  minlength="10" required></textarea>
+      </div>
+
+      <!-- BOTÃO DE ENVIO -->
+      <div class="campo">
+        <button type="submit" class="btn-enviar">Enviar mensagem</button>
+      </div>
+
+    </form>
+  </main>
+
+  <footer><!-- rodapé --></footer>
+</body>
+</html>
